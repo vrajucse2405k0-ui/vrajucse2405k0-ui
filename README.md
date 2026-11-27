@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**vrajucse2405k0-ui/vrajucse2405k0-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Raju! 👋
 
-Here are some ideas to get you started:
+🎓 B.Tech Computer Science Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in Programming and Data Science.
+
+## About Me
+- I am a Computer Science student.
+- I love learning new technologies.
+- I enjoy developing projects.
+
+## Skills
+- Python
+- Java
+- SQL
+- HTML
+- Excel
+
+## My Projects
+- Real-Time Traffic Update Web Application
+- Smart Nutrition Diet Planning Application
+- Retail Location Optimization
+
+## GitHub Activity
+- Learning Git and GitHub.
+- Uploading coding projects.
+- Improving programming skills.
+
+## Contact
+- GitHub: https://github.com/vrajucse2405k0-ui
+
+---
+⭐ Thank you for visiting my profile!
